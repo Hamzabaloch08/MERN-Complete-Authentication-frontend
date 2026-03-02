@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-  baseURL: "https://pneumonic-pandora-nonidyllic.ngrok-free.dev/api",
+  baseURL: "https://mern-complete-authentication-backen.vercel.app/api",
 });
 
 export default API;
